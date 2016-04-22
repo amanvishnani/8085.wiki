@@ -12,7 +12,7 @@ https://netbeans.org/downloads/
 ## Steps:
 - Install JDK
 - Install NetBeans IDE
-- [Clone Git](http://amanvishnani.com)
+- [Clone Git](https://github.com/amanvishnani/8085/wiki/Setting-Environment-in-NetBeans-IDE#clone-git)
 - Compile and run test1.java file
 
 ## Clone Git
